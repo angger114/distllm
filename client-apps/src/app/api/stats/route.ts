@@ -4,7 +4,7 @@ import { formatConversation, ASPECT_REFERENCES } from './utils';
 import { scoringWithPrompt } from './scoring';
 import { auth } from "@/auth";
 
-export const runtime = "edge";
+export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(req: NextRequest) {
