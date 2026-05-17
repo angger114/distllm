@@ -10,7 +10,7 @@ import {
 } from "@/lib/cookies";
 
 const cognitoClient = new CognitoIdentityProviderClient({
-   region: process.env.AWS_REGION,
+   region: process.env.NEXT_PUBLIC_AWS_REGION,
 });
 
 async function refreshAccessToken(refreshToken: string) {

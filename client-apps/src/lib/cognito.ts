@@ -9,7 +9,7 @@ import {
 } from "@aws-sdk/client-cognito-identity-provider";
 
 const cognitoClient = new CognitoIdentityProviderClient({
-   region: process.env.AWS_REGION || "us-east-1",
+   region: process.env.NEXT_PUBLIC_AWS_REGION || "us-east-1",
 });
 
 interface RefreshTokenResult {
@@ -101,7 +101,7 @@ export const refreshAccessToken = async (
 export const forgotPassword = async (username: string): Promise<any> => {
    try {
       const command = new ForgotPasswordCommand({
-         ClientId: process.env.NET_PUBLIC_COGNITO_CLIENT_ID,
+         ClientId: process.env.NEXT_PUBLIC_COGNITO_CLIENT_ID,
          Username: username,
       });
 
